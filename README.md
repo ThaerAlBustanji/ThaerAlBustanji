@@ -1,95 +1,80 @@
-# Hi there, I'm Thaer AlBustanji 👋
+<h1 align="center">Hi 👋, I'm Thaer AlBustanji</h1>
+<h3 align="center">Software Engineer | Back-End .NET Developer</h3>
 
-## 👨‍💻 About Me
-- 💻 Software Engineer | Flutter Developer  
-- 📍 Amman, Jordan  
-- 🚀 Passionate about building scalable, clean, and user-centered applications  
-- 📱 Focused on mobile application development using Flutter  
+<p align="center">
+  <a href="https://www.linkedin.com/in/thaeral-bustanji"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:thaerbostanji11@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Amman,%20Jordan-2E7D32?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+</p>
 
-## 🧠 Summary
-Software Engineer and Flutter Developer with hands-on experience in mobile application development,
-responsive UI design, API integration, and Firebase services. Skilled in building scalable applications
-using clean architecture and best coding practices. Strong problem-solving abilities with a passion
-for continuous learning and delivering high-quality, user-focused solutions.
+---
 
-## 🛠️ Technical Skills
+## 🚀 About Me
 
-### Programming Languages
-- Dart  
-- JavaScript  
-- HTML, CSS  
+I'm a Software Engineer specializing in **back-end development with ASP.NET Core and C#**.
+I build RESTful APIs and web applications using **Entity Framework Core** and **SQL Server**, applying **Clean Architecture**, **Dependency Injection**, and **JWT-based authentication**.
 
-### Mobile Development
-- Flutter  
-- Responsive UI  
-- State Management  
-- REST APIs  
-- Firebase (Authentication, Firestore)  
+- 🎓 Bachelor of Software Engineering — **Al-Balqa Applied University** (2021 – 2025)
+- 🔭 Currently focused on building scalable, reliable back-end systems with .NET
+- 📱 I also build cross-platform mobile apps with **Flutter**
+- 🌱 Always learning new technologies and writing clean, maintainable code
+- 💼 Open to **Back-End Developer** opportunities
+- 🗣️ Languages: Arabic (Native), English (Intermediate)
 
-### Web Development
-- WordPress  
-- WooCommerce  
-- HTML, CSS, JavaScript  
+---
 
-### Databases
-- Firestore  
-- SQL (Basic)  
+## 🛠️ Tech Stack
 
-### Architecture & Design
-- MVC  
-- Feature-First Architecture  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,js,dart,python,flutter,firebase,html,css,git,github,postman,sqlite,django&perline=14" alt="Tech stack icons"/>
+</p>
 
-### Version Control & Tools
-- Git  
-- GitHub  
+| Area | Technologies |
+|------|--------------|
+| **Languages** | C#, JavaScript, Dart, Python |
+| **Back-End** | ASP.NET Core, ASP.NET Core MVC, ASP.NET Core Web API, RESTful APIs, Entity Framework Core, LINQ, Dependency Injection, Authentication & Authorization, JWT |
+| **Databases** | SQL Server, SQLite, SQL, Firebase (Authentication, Firestore) |
+| **Architecture & Design** | OOP, MVC, Clean Architecture, Feature-Based Architecture |
+| **Front-End** | HTML, CSS, JavaScript, Razor Views |
+| **Mobile** | Flutter, Responsive UI, State Management, API Integration |
+| **Tools** | Git, GitHub, Postman |
 
-## 💼 Projects
+---
 
-### 🔹 Balgh Platform – Graduation Project
-A web-based complaint management system developed using **ASP.NET Core MVC**.  
-The platform allows users to report infrastructure issues and provides dashboards for
-government entities to efficiently manage, track, and respond to complaints.
+## 💼 Experience
 
-### 🔹 HUNGRY – Food Ordering Mobile Application
-A Flutter-based mobile application developed using **Feature-Based Architecture**,
-with a strong focus on clean code, scalability, and maintainability.  
-The app integrates RESTful APIs with a clear separation between UI, business logic,
-and data layers.
+**Full Stack Developer Trainee** — *AGI Group*
+- Developed web applications and RESTful APIs using Python and Django, with database integration.
+- Integrated AI capabilities into practical software projects to enhance functionality and user experience.
 
-### 🔹 Mini Flutter Projects
-- **E-Commerce App**: Product listing and cart UI with responsive design and API integration  
-- **Notes App**: Create and view notes with local storage and multi-language support  
-- **Weather App**: Displays real-time weather data using API integration and dynamic UI  
+**Mobile App Development Trainee (Flutter)** — *Luminus, DigiSkills Program, Amman* · 07/2025 – 11/2025
+- Built mobile applications with Flutter following clean code principles and organized architecture.
+- Integrated RESTful APIs and Firebase services (Authentication, Firestore).
+- Applied State Management and responsive UI practices.
 
-## 🎓 Education
-**Bachelor of Software Engineering**  
-Al-Balqa Applied University  
-2021 – 2025  
+---
 
-## 📚 Courses & Training
+## 📂 Featured Projects
 
-### Mobile App Development Trainee – Flutter  
-**Luminus – DigiSkills Program** | Amman, Jordan  
-*07/2025 – 11/2025*
-- Completed intensive practical training in mobile application development using Flutter  
-- Built multiple hands-on projects following clean code principles and organized architecture  
-- Developed interactive and responsive user interfaces  
-- Applied state management and REST API integration  
-- Integrated Firebase services including Authentication and Firestore Database  
+### 🏛️ [Balgh Platform](https://github.com/ThaerAlBustanji/BalghProject) — Graduation Project
+A web-based **complaint management system** where users submit infrastructure complaints with photos and location, track their status, and receive email notifications. Includes **admin and government-entity dashboards** with statistics and filtering.
 
-### Building and Designing Websites Using WordPress  
-**Dot.Jordan** | Amman, Jordan  
-*08/2024 – 10/2024*
-- Designed and developed websites using WordPress  
-- Customized templates and plugins to meet client needs  
-- Created e-commerce websites using WooCommerce  
-- Managed and updated website content regularly  
+`ASP.NET Core MVC` `Entity Framework Core` `SQL Server`
 
-## 🌍 Languages
-- Arabic: Native  
-- English: Intermediate  
+### 🍔 [Hungry](https://github.com/ThaerAlBustanji/hungry) — Food Ordering App
+A **Flutter** food ordering app: log in, browse meals, manage a cart, place orders, and save favorites. Built with **Feature-Based Architecture** and **Provider** for state management, with RESTful API integration and a clear separation between UI, business logic, and data layers.
 
-## 📫 Contact
-- 📧 Email: thaerbostanji11@gmail.com  
-- 🌐 GitHub: https://github.com/YOUR_USERNAME  
-- 🔗 LinkedIn: https://linkedin.com/in/YOUR_LINK
+`Flutter` `Dart` `Provider` `REST API`
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ThaerAlBustanji&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThaerAlBustanji&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
+
+---
+
+<p align="center">⭐ Thanks for visiting my profile! Feel free to reach out.</p>
